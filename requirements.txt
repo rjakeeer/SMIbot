@@ -1,0 +1,24 @@
+# Bot framework
+python-telegram-bot[ext]==21.6
+
+# Telegram channel scraping
+Telethon==1.37.0
+
+# Twitter/X scraping (free, no API key)
+twikit==2.3.1
+
+# Database
+SQLAlchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+
+# NLP / Analysis
+transformers==4.47.1
+torch==2.5.1
+scikit-learn==1.6.1
+
+# Config
+pydantic-settings==2.7.1
+
+# Utilities
+aiohttp==3.11.11
